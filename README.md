@@ -57,7 +57,7 @@ Automatically extracts:
 ---
 
 # 🛠️ Tech Stack
-
+ 
 ## Frontend
 - React.js
 - Tailwind CSS
