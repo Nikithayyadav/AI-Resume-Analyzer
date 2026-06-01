@@ -7,7 +7,7 @@ JobFit AI helps users:
 - Analyze resumes
 - Calculate ATS score
 - Match resumes with job descriptions
-- Detect missing skills
+- Detect missing skills 
 - Generate AI-optimized ATS resumes
 - Download professional recruiter-ready resumes
 
