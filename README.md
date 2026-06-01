@@ -79,7 +79,7 @@ Automatically extracts:
 
 # 🧠 System Architecture
 
-```txt
+```txt 
 Resume Upload
       ↓
 Resume Parser
