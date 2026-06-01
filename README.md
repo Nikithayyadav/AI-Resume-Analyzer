@@ -22,7 +22,7 @@ JobFit AI helps users:
 - Provide resume improvement feedback
 
 ## ✅ Job Description Matching
-- Compare resume with job description
+- Compare resume with job description 
 - Calculate job match percentage
 - Identify matching skills
 - Improve resume according to role requirements
